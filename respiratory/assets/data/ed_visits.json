@@ -1,17 +1,13 @@
 {
-  "generated": "2026-12-16T00:00:00",
+  "generated": "2026-12-21T00:00:00",
   "unit": "Percentage (%) of ED Visits",
   "illnesses": [
     {
       "key": "covid",
       "label": "COVID-19",
       "current_label": "Current (Dec 2025\u2013Dec 2026)",
-      "previous_label": "Prior year (Dec 2024\u2013Nov 2025)",
+      "previous_label": "Prior year (Dec 2024\u2013Dec 2025)",
       "points": [
-        {
-          "date": "2025-12-07",
-          "value": 0.761
-        },
         {
           "date": "2025-12-14",
           "value": 0.574
@@ -210,7 +206,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 1.242
+          "value": 1.24
         },
         {
           "date": "2026-11-29",
@@ -219,6 +215,10 @@
         {
           "date": "2026-12-06",
           "value": 1.614
+        },
+        {
+          "date": "2026-12-13",
+          "value": 1.766
         }
       ],
       "previous_points": [
@@ -425,6 +425,10 @@
         {
           "date": "2025-11-30",
           "value": 0.639
+        },
+        {
+          "date": "2025-12-07",
+          "value": 0.761
         }
       ]
     },
@@ -432,12 +436,8 @@
       "key": "influenza",
       "label": "Influenza",
       "current_label": "Current (Dec 2025\u2013Dec 2026)",
-      "previous_label": "Prior year (Dec 2024\u2013Nov 2025)",
+      "previous_label": "Prior year (Dec 2024\u2013Dec 2025)",
       "points": [
-        {
-          "date": "2025-12-07",
-          "value": 0.913
-        },
         {
           "date": "2025-12-14",
           "value": 6.026
@@ -632,11 +632,11 @@
         },
         {
           "date": "2026-11-15",
-          "value": 1.246
+          "value": 1.342
         },
         {
           "date": "2026-11-22",
-          "value": 1.242
+          "value": 1.24
         },
         {
           "date": "2026-11-29",
@@ -645,6 +645,10 @@
         {
           "date": "2026-12-06",
           "value": 0.987
+        },
+        {
+          "date": "2026-12-13",
+          "value": 2.23
         }
       ],
       "previous_points": [
@@ -851,6 +855,10 @@
         {
           "date": "2025-11-30",
           "value": 0.799
+        },
+        {
+          "date": "2025-12-07",
+          "value": 0.913
         }
       ]
     },
@@ -858,12 +866,8 @@
       "key": "rsv",
       "label": "RSV",
       "current_label": "Current (Dec 2025\u2013Dec 2026)",
-      "previous_label": "Prior year (Dec 2024\u2013Nov 2025)",
+      "previous_label": "Prior year (Dec 2024\u2013Dec 2025)",
       "points": [
-        {
-          "date": "2025-12-07",
-          "value": 0.152
-        },
         {
           "date": "2025-12-14",
           "value": 0.287
@@ -1062,7 +1066,7 @@
         },
         {
           "date": "2026-11-22",
-          "value": 0.226
+          "value": 0.225
         },
         {
           "date": "2026-11-29",
@@ -1071,6 +1075,10 @@
         {
           "date": "2026-12-06",
           "value": 0.09
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0.0
         }
       ],
       "previous_points": [
@@ -1277,6 +1285,10 @@
         {
           "date": "2025-11-30",
           "value": 0.16
+        },
+        {
+          "date": "2025-12-07",
+          "value": 0.152
         }
       ]
     }
